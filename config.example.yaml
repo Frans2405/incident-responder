@@ -1,0 +1,23 @@
+# Incident Responder Configuration
+# Copy file ini jadi config.yaml dan isi dengan nilai asli kamu
+
+slack_webhook: "https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+hostname_label: "my-server"
+poll_interval: 30
+cooldown_minutes: 15
+
+thresholds:
+  cpu:
+    warning: 70
+    critical: 90
+  memory:
+    warning: 80
+    critical: 95
+  disk:
+    warning: 85
+    critical: 95
+
+remediation:
+  enabled: true
+  tmp_cleanup_days: 7
+  drop_pagecache: true

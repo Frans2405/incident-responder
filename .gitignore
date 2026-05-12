@@ -1,0 +1,11 @@
+venv/
+.venv/
+config.yaml
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.log
+.DS_Store
+.vscode/
+.idea/
