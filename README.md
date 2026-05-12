@@ -2,7 +2,7 @@
 
 # incident-responder
 
-![CI](https://github.com/[Frans2405]/incident-responder/actions/workflows/test.yml/badge.svg)
+![CI](https://github.com/Frans2405/incident-responder/actions/workflows/test.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
